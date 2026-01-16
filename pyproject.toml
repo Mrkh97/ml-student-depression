@@ -1,0 +1,22 @@
+[project]
+name = "roboticswarmintelligence"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "kagglehub>=0.4.0",
+    "matplotlib>=3.10.8",
+    "mlxtend>=0.24.0",
+    "nbformat>=5.10.4",
+    "numpy>=2.3.5",
+    "pandas>=2.3.3",
+    "pandas-stubs~=2.3.3",
+    "plotly>=6.5.1",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.16.3",
+    "scipy-stubs~=1.16.3",
+    "seaborn>=0.13.2",
+    "tensorflow>=2.20.0",
+    "xgboost>=3.1.2",
+]
